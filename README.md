@@ -44,7 +44,7 @@ Docker · Git
 | Shortlist | Movie catalogue and recommendation system built for an OOP course, using inheritance, polymorphism, Strategy and Repository patterns, and MovieLens data | Java, Streamlit |
 | [Property Management System] | Django-based system for property management | Python, Django |
 
-*(ajuste nomes, links e descrições exatas dos repositórios acima — coloquei o que você já tinha me contado, mas os detalhes finos só você tem)*
+
 
 ## Currently Learning
 Deepening my math foundations — linear algebra, discrete math and calculus applied to AI
