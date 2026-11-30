@@ -4,7 +4,7 @@ Computer Science student at UFG · Future AI Engineer and Cloud Engineer  · Com
 
 ## About me
 🎓 Studying Computer Science at Universidade Federal de Goiás (UFG)
-🩺 **My goal is to become an AI Engineer, combining mathematical depth woth Cloud Computing to build and optimize machine learning models**, that's the direction behind everything below:
+🩺 **My goal is to become an AI Engineer, combining mathematical depth with Cloud Computing to build and optimize machine learning models**, that's the direction behind everything below:
 🧪 Member of AKCIT (Centro de Competência EMBRAPII em Tecnologias Imersivas) and LabMol (Laboratório de Modelagem Molecular e Planejamento de Fármacos, UFG) — working on Project Sofia, a visionary project for olfactory virtual reality;
 🤖 Member of Computer Visiom Study Group at CEIA/UFG — working with Convolutional Neural Networks, Vision Transformers, Swin Transformer, Contrastive Language-Image Pre-training) and DINO;
 🧠 Interested in AI Engineering for Healthcare;
