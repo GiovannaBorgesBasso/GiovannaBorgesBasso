@@ -1,15 +1,15 @@
 [README.md](https://github.com/user-attachments/files/31349200/README.md)
 Hi, I'm Giovanna Borges 👩‍💻
-Computer Science student at UFG · Future AI Engineer for Healthcare 🩺 · Bioinformatics, NLP & Agents enthusiast
+Computer Science student at UFG · Future AI Engineer and Cloud Engineer  · Computer Vision, NLP & Agents enthusiast
 
 ## About me
 🎓 Studying Computer Science at Universidade Federal de Goiás (UFG)
-🩺 **My goal is to become an AI Engineer at the intersection of Artificial Intelligence and Health** — that's the direction behind everything below
-🧪 Member of LabMol (Laboratório de Modelagem Molecular e Planejamento de Fármacos, UFG) — working on QSAR modeling, computational drug discovery, and machine learning applied to pharmacology and bioinformatics
-🤖 Member of the NLP Study Group at CEIA/UFG — working with LLMs, autonomous agents (LangGraph) and RAG pipelines applied to real-world data
-🧠 Interested in AI Engineering for Healthcare, Bioinformatics, Natural Language Processing, and AI Agents
-🌐 Exploring Digital Twins and their surrounding ecosystem (IoT, distributed systems) through the Gêmeos Digitais course at INF/UFG
-🌱 Currently deepening my knowledge in AI models, GNNs for chemistry and genomics & agent architectures.
+🩺 **My goal is to become an AI Engineer, combining mathematical depth woth Cloud Computing to build and optimize machine learning models**, that's the direction behind everything below:
+🧪 Member of AKCIT (Centro de Competência EMBRAPII em Tecnologias Imersivas) and LabMol (Laboratório de Modelagem Molecular e Planejamento de Fármacos, UFG) — working on Project Sofia, a visionary project for olfactory virtual reality;
+🤖 Member of Computer Visiom Study Group at CEIA/UFG — working with Convolutional Neural Networks, Vision Transformers, Swin Transformer, Contrastive Language-Image Pre-training) and DINO;
+🧠 Interested in AI Engineering for Healthcare;
+🌐 Exploring Digital Twins and their surrounding ecosystem (IoT, distributed systems) through the Gêmeos Digitais course at INF/UFG;
+🌱 Currently deepening my knowledge in AI models, Deep Math for better understanting of Machine Learning;
 📍 Based in Goiânia, Brazil
 
 ## Tech Stack
